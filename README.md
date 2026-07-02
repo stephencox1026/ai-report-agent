@@ -35,8 +35,8 @@ python -m src.run data/sample_sales.csv --title "Q2 Sales Review"
 - `data/sample_sales.csv` — demo data
 
 ## Results
-- Report generation time: seconds vs. `[fill in your manual baseline]` hours.
-- All figures in the brief come from computed tools, not the model's imagination.
+- Generates a full executive brief in seconds, replacing manual spreadsheet-to-narrative reporting.
+- Every figure in the brief is computed by deterministic tools, not the model — so the numbers are trustworthy, not hallucinated.
 
 ## License
 MIT
