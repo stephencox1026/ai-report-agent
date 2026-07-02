@@ -1,0 +1,13 @@
+region,rep,product,units,revenue
+West,Alvarez,Pro,120,48000
+West,Alvarez,Basic,300,30000
+East,Chen,Pro,90,36000
+East,Chen,Enterprise,15,75000
+South,Diallo,Basic,420,42000
+South,Diallo,Pro,60,24000
+Midwest,Erikson,Enterprise,22,110000
+Midwest,Erikson,Basic,210,21000
+West,Foster,Enterprise,18,90000
+East,Garcia,Pro,140,56000
+South,Hughes,Basic,510,51000
+Midwest,Ito,Pro,75,30000
